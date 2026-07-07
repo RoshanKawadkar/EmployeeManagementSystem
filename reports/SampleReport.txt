@@ -1,0 +1,16 @@
+
+EMPLOYEE MANAGEMENT REPORT
+
+Total Employees : 3
+
+Department Summary
+
+Engineering : 1
+Marketing : 1
+HR : 1
+
+Highest Salary : ₹95000
+
+Lowest Salary : ₹75000
+
+Average Salary : ₹85000

@@ -1,0 +1,4 @@
+
+E001,Alice Johnson,Engineering,Software Developer,85000
+E002,Bob Wilson,Marketing,Manager,95000
+E003,Carol Davis,HR,Specialist,75000
